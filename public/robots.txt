@@ -1,0 +1,13 @@
+# robots.txt for Codrex
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://codrex.tech/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 0
+
+# Block specific paths (if needed)
+# Disallow: /admin/
+# Disallow: /private/
